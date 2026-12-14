@@ -1,0 +1,21 @@
+# Flutter/Dart/Pub related
+.dart_tool/
+.packages
+.pub/
+build/
+.flutter-plugins
+.flutter-plugins-dependencies
+.flutter-versions
+.idea/
+.android/
+.ios/
+.flutter/
+pubspec.lock
+
+# VS Code
+.vscode/
+*.code-workspace
+
+# Misc
+*.log
+*.tmp

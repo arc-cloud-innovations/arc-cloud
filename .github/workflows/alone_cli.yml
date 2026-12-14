@@ -1,0 +1,26 @@
+name: ALONE On-Demand CLI
+on:
+  workflow_dispatch:
+    inputs:
+      command:
+        description: 'CLI command to run'
+        required: true
+permissions:
+  contents: write
+jobs:
+  run-cli:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: subosito/flutter-action@v2
+        with:
+          channel: stable
+      - name: Execute CLI
+        run: |
+          ${{ github.event.inputs.command }}
+      - name: Commit changes if any
+        run: |
+          git config user.name 'ALONE Bot'
+          git config user.email 'alone@arccloud.dev'
+          git add -A
+          git diff --cached --quiet || (git commit -m "chore: run ${{ github.event.inputs.command }} via ALONE" && git push)

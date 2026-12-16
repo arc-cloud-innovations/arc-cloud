@@ -1,12 +1,17 @@
-import React from 'react';
-import { createRoot } from 'react-dom/client';
-import './index.css';
-import App from './App';
+/**
+ * Entry point for the arc-cloud application.
+ * It imports the core module and demonstrates a simple usage.
+ */
 
-const container = document.getElementById('root');
-const root = createRoot(container);
-root.render(
-  <React.StrictMode>
-    <App />
-  </React.StrictMode>
-);
+const { greet } = require('./core/core');
+
+function main() {
+  const message = greet('Arc Cloud');
+  console.log(message);
+}
+
+if (require.main === module) {
+  main();
+}
+
+module.exports = { main };

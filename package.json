@@ -1,18 +1,14 @@
 {
   "name": "arc-cloud",
-  "version": "0.1.0",
-  "description": "A minimal scaffold for the arc-cloud project.",
-  "main": "src/index.js",
+  "version": "1.0.0",
+  "description": "Arc Cloud web application",
+  "main": "src/app.js",
   "scripts": {
-    "start": "node src/index.js",
-    "test": "node tests/core.test.js"
+    "start": "live-server ."
   },
-  "keywords": [
-    "arc",
-    "cloud",
-    "core"
-  ],
   "author": "",
   "license": "MIT",
-  "devDependencies": {}
+  "devDependencies": {
+    "live-server": "^1.2.2"
+  }
 }

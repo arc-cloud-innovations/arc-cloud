@@ -1,30 +1,19 @@
-# arc-cloud
+# Arc Cloud
 
-A minimal scaffold for the **arc-cloud** project. This repository contains a core module that can be extended with additional cloud‑related functionality.
-
-## Scripts
-
-```bash
-# Install dependencies
-npm install
-
-# Run the application
-npm start
-
-# Run tests
-npm test
-```
+A simple web application scaffold for the Arc Cloud project.
 
 ## Project Structure
 
+- **index.html** – Entry point of the application (now located at the project root).
+- **src/** – Source files.
+  - **app.js** – Main JavaScript entry.
+  - **style.css** – Stylesheet.
+
+## Development
+
+```bash
+npm install
+npm start
 ```
-arc-cloud/
-├── src/
-│   ├── index.js        # Entry point
-│   └── core/
-│       └── core.js     # Core module implementation
-├── tests/
-│   └── core.test.js    # Unit tests for the core module
-├── package.json        # Project metadata and scripts
-└── README.md           # This file
-```
+
+This will launch a live‑server serving the project with `index.html` as the root page.

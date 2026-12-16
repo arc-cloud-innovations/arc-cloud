@@ -1,38 +1,17 @@
-# Arc-Cloud Calendar App
+# arc-cloud
 
-A lightweight, modular React calendar application.  
-The app displays the current month in a grid format and allows navigation between months.
+A minimal scaffold for the **arc-cloud** project. This repository contains a core module that can be extended with additional cloud‑related functionality.
 
-## Features
-
-- Shows days of the current month with correct weekday alignment.
-- Navigation buttons to move to previous/next month.
-- Responsive layout using simple CSS Grid.
-- Unit tests with Jest & React Testing Library.
-
-## Getting Started
+## Scripts
 
 ```bash
-# Clone the repository
-git clone <repo-url>
-cd arc-cloud
-
 # Install dependencies
 npm install
 
-# Run the development server
+# Run the application
 npm start
-```
 
-## Building for Production
-
-```bash
-npm run build
-```
-
-## Running Tests
-
-```bash
+# Run tests
 npm test
 ```
 
@@ -40,18 +19,12 @@ npm test
 
 ```
 arc-cloud/
-├─ public/
-│   └─ index.html          # HTML entry point
-├─ src/
-│   ├─ index.js            # React entry point
-│   ├─ App.js              # Root component
-│   └─ Calendar.js         # Calendar component
-├─ tests/
-│   └─ Calendar.test.js   # Unit tests for Calendar
-├─ package.json
-└─ README.md
+├── src/
+│   ├── index.js        # Entry point
+│   └── core/
+│       └── core.js     # Core module implementation
+├── tests/
+│   └── core.test.js    # Unit tests for the core module
+├── package.json        # Project metadata and scripts
+└── README.md           # This file
 ```
-
-## License
-
-MIT

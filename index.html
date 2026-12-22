@@ -33,7 +33,7 @@
 
         body {
             font-family: 'Inter', sans-serif;
-            background: var(--bg-dark);
+            background: #000;
             color: var(--text-primary);
             line-height: 1.6;
             overflow-x: hidden;
@@ -181,75 +181,5 @@
 
         .orb:nth-child(1) {
             top: -100px;
-            left: -100px;
-        }
-
-        .orb:nth-child(2) {
-            bottom: -120px;
-            right: -120px;
-            animation-direction: reverse;
-        }
-
-        @keyframes float {
-            0%,100% { transform: translateY(0) rotate(0deg); }
-            50% { transform: translateY(30px) rotate(15deg); }
-        }
-
-        /* ==== Features ==== */
-        .features {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
-            gap: 2rem;
-        }
-
-        .card {
-            background: var(--glass-bg);
-            border: 1px solid var(--glass-border);
-            border-radius: 15px;
-            padding: 2rem;
-            backdrop-filter: blur(10px);
-            text-align: center;
-            transition: transform .3s, box-shadow .3s;
-        }
-
-        .card:hover {
-            transform: translateY(-5px);
-            box-shadow: 0 10px 30px rgba(0,0,0,.5);
-        }
-
-        .card i {
-            font-size: 2.5rem;
-            margin-bottom: .8rem;
-            background: linear-gradient(45deg, var(--gradient-1), var(--gradient-2));
-            -webkit-background-clip: text;
-            -webkit-text-fill-color: transparent;
-        }
-
-        .card h3 {
-            margin: .8rem 0 .5rem;
-            font-size: 1.2rem;
-        }
-
-        .card p {
-            font-size: .9rem;
-            color: var(--text-secondary);
-        }
-
-        /* ==== How It Works ==== */
-        .steps {
-            display: flex;
-            flex-direction: column;
-            gap: 2rem;
-        }
-
-        .step {
-            display: flex;
-            align-items: center;
-            gap: 1.5rem;
-        }
-
-        .step-number {
-            font-size: 2rem;
-            font-weight: 700;
-            background: linear-gradient(45deg, var
+            left:
 </html>

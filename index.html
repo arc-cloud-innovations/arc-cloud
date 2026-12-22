@@ -65,6 +65,39 @@
             z-index: 1000;
         }
 
+        .search-bar {
+            display: flex;
+            align-items: center;
+            background: rgba(255, 255, 255, 0.1);
+            border-radius: 20px;
+            padding: 0.5rem;
+            width: 300px;
+        }
+
+        .search-bar input {
+            background: transparent;
+            border: none;
+            color: var(--text-primary);
+            padding: 0.5rem;
+            width: 100%;
+        }
+
+        .search-bar input::placeholder {
+            color: var(--text-secondary);
+        }
+
+        .search-bar button {
+            background: var(--gradient-2);
+            border: none;
+            border-radius: 50%;
+            padding: 0.5rem;
+            cursor: pointer;
+        }
+
+        .search-bar button i {
+            color: #fff;
+        }
+
         .logo {
             font-size: 1.5rem;
             font-weight: 700;
@@ -182,4 +215,37 @@
         .orb:nth-child(1) {
             top: -100px;
             left:
+        </style>
+    </head>
+    <body>
+        <header>
+            <div class="search-bar">
+                <input type="text" placeholder="Search..." />
+                <button><i class="fas fa-search"></i></button>
+            </div>
+            <div class="logo">
+                <i class="fas fa-cloud"></i>
+                Arc-Cloud
+            </div>
+            <nav>
+                <a href="#features">Features</a>
+                <a href="#pricing">Pricing</a>
+                <a href="#contact">Contact</a>
+            </nav>
+            <div class="actions">
+                <button class="btn btn-primary">Get Started</button>
+                <button class="btn btn-secondary">Learn More</button>
+            </div>
+        </header>
+        <section class="hero">
+            <h1>Welcome to Arc-Cloud</h1>
+            <p>Your personal AI intelligence for the cloud.</p>
+            <div class="actions">
+                <button class="btn btn-primary">Get Started</button>
+                <button class="btn btn-secondary">Learn More</button>
+            </div>
+        </section>
+        <div class="orb"></div>
+        <div class="orb"></div>
+    </body>
 </html>

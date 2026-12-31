@@ -1,11 +1,12 @@
 import React from 'react';
-import Calendar from './Calendar';
+import Chat from './Chat';
 
 function App() {
   return (
-    <div>
-      <h1 style={{ textAlign: 'center' }}>Arc-Cloud Calendar</h1>
-      <Calendar />
+    <div style={{ fontFamily: 'Arial, sans-serif', padding: '2rem' }}>
+      <h1>Welcome to Arc Cloud</h1>
+      <p>This is a minimal React application.</p>
+      <Chat />
     </div>
   );
 }
